@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aid4Odette</title>
+  <title>Aid4Odette (school project)</title>
   <link href="css/fontawesome.css" rel="stylesheet" />
   <link href="css/brands.css" rel="stylesheet" />
   <link href="css/solid.css" rel="stylesheet" />
@@ -14,6 +14,11 @@
 </head>
 
 <body>
+  <!-- Always visible, so nobody mistakes this page for a real charity -->
+  <p class="schoolNotice" role="note">
+    <strong>School project.</strong> Aid4Odette is not a real charity. The figures and contact details are samples,
+    and no donations are collected.
+  </p>
   <div class="bg-body-tertiary">
     <div class="container">
       <div class="row">
@@ -66,7 +71,7 @@
             beneficiary of all donations made to this fund.
           </p>
           <br /><br /><br /><br /><br /><br /><br /><br /><br />
-          <a class="donateButton btn btn-primary">DONATE NOW</a>
+          <a class="donateButton btn btn-primary" href="#donate">DONATE NOW</a>
           <br /> <br /><audio controls autoplay>
             <source src="audio/AUDIO.mp3" type="audio/mpeg">
             Your browser does not support the audio element.
@@ -183,7 +188,7 @@
         <div class="col-md-12 mb-4">
           <div class="card mb-4">
             <div class="card-header py-3">
-              <h5 class="mb-0">Donation Details</h5>
+              <h5 class="mb-0">Donation Details (sample form)</h5>
             </div>
             <div class="card-body">
               <form>
@@ -233,65 +238,12 @@
                   </label>
                 </div>
 
-                <hr class="my-4" />
-
-                <h5 class="mb-4">Payment Information</h5>
-
-                <div class="form-check">
-                  <input class="form-check-input" type="radio" name="flexRadioDefault" id="checkoutForm3" checked />
-                  <label class="form-check-label" for="checkoutForm3">
-                    Credit card
-                  </label>
+                <p class="text-center">This is a school project, so the form does not send anything.</p>
+                <div class="text-center">
+                  <button class="btn btn-secondary btn-lg" type="button" disabled>
+                    Donations are turned off
+                  </button>
                 </div>
-
-                <div class="form-check">
-                  <input class="form-check-input" type="radio" name="flexRadioDefault" id="checkoutForm4" />
-                  <label class="form-check-label" for="checkoutForm4">
-                    Debit card
-                  </label>
-                </div>
-
-                <div class="form-check mb-4">
-                  <input class="form-check-input" type="radio" name="flexRadioDefault" id="checkoutForm5" />
-                  <label class="form-check-label" for="checkoutForm5">
-                    Paypal
-                  </label>
-                </div>
-
-                <div class="row mb-4">
-                  <div class="col">
-                    <div data-mdb-input-init class="form-outline">
-                      <input type="text" id="formNameOnCard" class="form-control" />
-                      <label class="form-label" for="formNameOnCard">Name on card</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div data-mdb-input-init class="form-outline">
-                      <input type="text" id="formCardNumber" class="form-control" />
-                      <label class="form-label" for="formCardNumber">Credit card number</label>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="row mb-4">
-                  <div class="col-3">
-                    <div data-mdb-input-init class="form-outline">
-                      <input type="text" id="formExpiration" class="form-control" />
-                      <label class="form-label" for="formExpiration">Expiration</label>
-                    </div>
-                  </div>
-                  <div class="col-3">
-                    <div data-mdb-input-init class="form-outline">
-                      <input type="text" id="formCVV" class="form-control" />
-                      <label class="form-label" for="formCVV">CVV</label>
-                    </div>
-                  </div>
-                </div>
-
-                <button data-mdb-button-init data-mdb-ripple-init class="btn btn-secondary btn-lg btn-block"
-                  type="submit">
-                  Donate
-                </button>
               </form>
             </div>
           </div>

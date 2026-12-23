@@ -176,3 +176,39 @@ h3.footerTitles{
     text-align: center;
     color: white;
 }
+
+/* School project notice: stays at the bottom of the screen */
+.schoolNotice {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1031;
+  margin: 0;
+  padding: 10px 16px;
+  background-color: #0c2750;
+  color: white;
+  font-family: Poppins-Regular;
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+/* room so the notice never covers the end of the page */
+body {
+  padding-bottom: 120px;
+}
+
+/* the photo was wider than the screen here, which made the page scroll sideways */
+@media screen and (max-width: 1439px) {
+  .heroImage {
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+/* long email addresses wrap instead of pushing the page wider */
+h5,
+.footerLinks {
+  overflow-wrap: anywhere;
+}
